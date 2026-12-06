@@ -1,6 +1,6 @@
 # Ex.06 Design of a Standard Calculator
 ## Date:
-
+     05/12/2026
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
 
